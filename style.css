@@ -581,6 +581,7 @@
  .row {
      display: flex;
      flex-wrap: wrap;
+     align-items: stretch;
      margin-right: -15px;
      margin-left: -15px;
  }
